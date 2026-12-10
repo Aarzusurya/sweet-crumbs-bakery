@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Sweet Crumbs</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                SWEET CRUMBS<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-link" id="nav-link">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="menu.html">OUR MENU</a></li>
+                <li><a href="index.html#cakes">OUR CAKES</a></li>
+                <li><a href="gallery.html" class="active">GALLERY</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="contact.html" class="order-btn">ORDER NOW</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="gallery-hero">
+
+        <div class="gallery-hero-overlay"></div>
+
+        <div class="gallery-hero-content">
+
+            <span class="gallery-eyebrow">✦ FRESHLY BAKED WITH LOVE ✦</span>
+
+            <h1>
+                A World Full of
+                <span>Sweet Moments.</span>
+            </h1>
+
+            <p>
+                Discover beautiful cakes, delicious desserts
+                and little moments of happiness created
+                specially for you.
+            </p>
+
+            <a href="#our-gallery" class="gallery-btn">
+                Explore Our Gallery
+            </a>
+
+        </div>
+
+        <div class="hero-bottom-text">
+            BAKED WITH LOVE · SHARED WITH HAPPINESS
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="gallery-intro">
+
+        <div class="intro-image">
+
+            <img src="images/White forest.jpg"
+                alt="Sweet Crumbs special cake">
+
+            <div class="intro-image-label">
+                <span>MADE WITH LOVE</span>
+                <strong>Since Every Bite Matters</strong>
+            </div>
+
+        </div>
+
+        <div class="intro-content">
+
+            <span class="gallery-subtitle">A LITTLE ABOUT OUR CREATIONS</span>
+
+            <h2>
+                Not Just Desserts,
+                <span>But Sweet Memories.</span>
+            </h2>
+
+            <p>
+                At Sweet Crumbs, every creation is a little piece
+                of happiness. From beautifully decorated cakes
+                to delightful bakery treats, we believe every
+                occasion deserves something special.
+            </p>
+
+            <p>
+                Explore our collection and discover the love,
+                creativity and sweetness behind every creation.
+            </p>
+
+            <a href="menu.html" class="text-link">
+                Explore Our Menu →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="gallery-main" id="our-gallery">
+
+        <div class="gallery-heading">
+
+            <span class="gallery-subtitle">OUR SWEET COLLECTION</span>
+
+            <h2>Beautiful Things We Bake</h2>
+
+            <p>
+                A little something for every craving,
+                celebration and happy moment.
+            </p>
+
+        </div>
+
+
+        <!-- FILTER BUTTONS -->
+        <div class="gallery-filters">
+
+            <button class="gallery-filter active"
+                data-filter="all" aria-pressed="true">
+                All Creations
+            </button>
+
+            <button class="gallery-filter"
+                data-filter="cakes" aria-pressed="false">
+                Cakes
+            </button>
+
+            <button class="gallery-filter"
+                data-filter="desserts" aria-pressed="false">
+                Desserts
+            </button>
+
+            <button class="gallery-filter"
+                data-filter="special" aria-pressed="false">
+                Special Moments
+            </button>
+
+        </div>
+
+
+        <!-- GALLERY GRID -->
+        <div class="gallery-grid">
+
+            <article class="gallery-card" data-category="cakes">
+
+                <div class="gallery-image">
+                    <img src="images/Blueberry.jpg" alt="Blueberry cake" loading="lazy">
+                    <span class="image-number">01</span>
+                    <div class="gallery-image-overlay">
+                        <span>Fresh & Fruity</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card-info">
+                    <span>FRESH & FRUITY</span>
+                    <h3>Blueberry Dream</h3>
+                    <p>A beautiful fruity treat for sweet moments.</p>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-card" data-category="cakes">
+
+                <div class="gallery-image">
+                    <img src="images/White forest.jpg" alt="White forest cake" loading="lazy">
+                    <span class="image-number">02</span>
+                    <div class="gallery-image-overlay">
+                        <span>Classic Favourite</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card-info">
+                    <span>CLASSIC FAVOURITE</span>
+                    <h3>White Forest</h3>
+                    <p>Soft, creamy and wonderfully delicious.</p>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-card" data-category="desserts">
+
+                <div class="gallery-image">
+                    <img src="images/chocolate.jpg" alt="Chocolate dessert" loading="lazy">
+                    <span class="image-number">03</span>
+                    <div class="gallery-image-overlay">
+                        <span>Chocolate Love</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card-info">
+                    <span>CHOCOLATE LOVE</span>
+                    <h3>Chocolate Delight</h3>
+                    <p>For everyone who loves chocolate.</p>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-card" data-category="cakes">
+
+                <div class="gallery-image">
+                    <img src="images/Mango.jpg" alt="Mango cake" loading="lazy">
+                    <span class="image-number">04</span>
+                    <div class="gallery-image-overlay">
+                        <span>Seasonal Special</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card-info">
+                    <span>SEASONAL SPECIAL</span>
+                    <h3>Mango Magic</h3>
+                    <p>A refreshing little burst of sweetness.</p>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-card" data-category="desserts">
+
+                <div class="gallery-image">
+                    <img src="images/vanilla.jpg" alt="Vanilla cake" loading="lazy">
+                    <span class="image-number">05</span>
+                    <div class="gallery-image-overlay">
+                        <span>Simply Delicious</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card-info">
+                    <span>SIMPLY DELICIOUS</span>
+                    <h3>Vanilla Bliss</h3>
+                    <p>Classic flavour with a lovely touch.</p>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-card" data-category="special">
+
+                <div class="gallery-image">
+                    <img src="images/fruite.jpg" alt="Fresh fruit cake" loading="lazy">
+                    <span class="image-number">06</span>
+                    <div class="gallery-image-overlay">
+                        <span>Made for Celebrations</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card-info">
+                    <span>MADE FOR CELEBRATIONS</span>
+                    <h3>Fruit Celebration</h3>
+                    <p>Make your special moments sweeter.</p>
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="gallery-bottom-note">
+            <span>✦</span>
+            Every creation has a little story of its own.
+            <span>✦</span>
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED SECTION -->
+    <section class="featured-section">
+
+        <div class="featured-image">
+            <img src="images/chocolate.jpg"
+                alt="Chocolate bakery special" loading="lazy">
+        </div>
+
+        <div class="featured-content">
+
+            <span class="gallery-subtitle">OUR LITTLE SPECIAL</span>
+
+            <h2>
+                A Little More
+                <span>Chocolate, Please!</span>
+            </h2>
+
+            <p>
+                Rich flavours, lovely textures and beautiful
+                creations. Sometimes all you need is a little
+                sweetness to make your day better.
+            </p>
+
+            <a href="menu.html" class="gallery-btn">
+                Discover Our Menu
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECIPE CORNER -->
+    <section class="recipe-section">
+
+        <div class="gallery-heading">
+
+            <span class="gallery-subtitle">FROM OUR KITCHEN</span>
+
+            <h2>The Sweet Recipe Corner</h2>
+
+            <p>A little baking inspiration for all dessert lovers.</p>
+
+        </div>
+
+
+        <div class="recipe-grid">
+
+            <article class="recipe-card">
+
+                <div class="recipe-image">
+                    <img src="images/chocolate.jpg"
+                        alt="Chocolate baking inspiration" loading="lazy">
+                    <span>CHOCOLATE SPECIAL</span>
+                </div>
+
+                <div class="recipe-info">
+                    <h3>Chocolate Lovers' Treat</h3>
+
+                    <p>
+                        Explore a delicious chocolate-inspired
+                        dessert idea for your next sweet craving.
+                    </p>
+
+                    <a href="menu.html">Explore Treats →</a>
+                </div>
+
+            </article>
+
+
+            <article class="recipe-card">
+
+                <div class="recipe-image">
+                    <img src="images/vanilla.jpg"
+                        alt="Vanilla baking inspiration" loading="lazy">
+                    <span>CLASSIC BAKING</span>
+                </div>
+
+                <div class="recipe-info">
+                    <h3>Classic Vanilla Delight</h3>
+
+                    <p>
+                        Simple flavours, beautiful presentation
+                        and a whole lot of sweetness.
+                    </p>
+
+                    <a href="menu.html">Explore Treats →</a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- BAKING PROCESS -->
+    <section class="baking-section">
+
+        <div class="baking-content">
+
+            <span class="gallery-subtitle">A GLIMPSE INTO OUR KITCHEN</span>
+
+            <h2>
+                Made Fresh,
+                <span>With All Our Heart.</span>
+            </h2>
+
+            <p>
+                Every beautiful creation begins with care,
+                creativity and a passion for baking.
+                We love making every little detail special.
+            </p>
+
+            <div class="baking-points">
+
+                <div>
+                    <span>01</span>
+                    <p>Thoughtful preparation</p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <p>Beautiful decoration</p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <p>Sweet finishing touches</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="baking-image">
+            <img src="images/about-cake.jpg"
+                alt="Sweet Crumbs baking creation" loading="lazy">
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOMER REVIEWS -->
+    <section class="gallery-reviews">
+
+        <div class="gallery-heading">
+
+            <span class="gallery-subtitle">A LITTLE CUSTOMER LOVE</span>
+
+            <h2>Sweet Words, Happy Hearts</h2>
+
+            <p>
+                Nothing makes us happier than making your
+                special moments a little sweeter.
+            </p>
+
+        </div>
+
+
+        <div class="reviews-grid">
+
+            <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p>
+                    "The cake looked beautiful and tasted
+                    absolutely delicious. Loved every bite!"
+                </p>
+
+                <div class="review-person">
+                    <div class="review-avatar">S</div>
+                    <div>
+                        <h3>Happy Customer</h3>
+                        <span>Sample Review</span>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="review-card featured-review">
+                <div class="review-stars">★★★★★</div>
+
+                <p>
+                    "Fresh, tasty and beautifully presented.
+                    Perfect for our special celebration."
+                </p>
+
+                <div class="review-person">
+                    <div class="review-avatar">A</div>
+                    <div>
+                        <h3>Happy Customer</h3>
+                        <span>Sample Review</span>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+
+                <p>
+                    "Amazing treats and lovely presentation.
+                    Would definitely love to order again!"
+                </p>
+
+                <div class="review-person">
+                    <div class="review-avatar">R</div>
+                    <div>
+                        <h3>Happy Customer</h3>
+                        <span>Sample Review</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="review-disclaimer">
+            Sample review designs. Replace with genuine customer feedback.
+        </p>
+
+    </section>
+
+
+    <!-- FINAL ORDER BANNER -->
+    <section class="gallery-bottom-cta">
+
+        <div class="cta-content">
+
+            <span>MAKE EVERY MOMENT SWEETER</span>
+
+            <h2>
+                Life is Short.<br>
+                Eat Something Sweet!
+            </h2>
+
+            <p>
+                Celebrate your happiness with something
+                delicious from Sweet Crumbs.
+            </p>
+
+            <a href="menu.html" class="gallery-btn">
+                Explore Our Menu
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMON FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <a href="index.html" class="footer-logo">
+                    SWEET CRUMBS<span>.</span>
+                </a>
+
+                <p>
+                    Freshly baked happiness in every bite.
+                    Making your special moments a little sweeter.
+                </p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="index.html#cakes">Our Cakes</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Contact Us</h3>
+
+                <p>Your Bakery Address, India</p>
+                <p>+91 98765 43210</p>
+                <p>hello@sweetcrumbs.com</p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Follow Us</h3>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/"
+                        target="_blank" rel="noopener noreferrer">Instagram</a>
+
+                    <a href="https://www.facebook.com/"
+                        target="_blank" rel="noopener noreferrer">Facebook</a>
+
+                    <a href="https://www.youtube.com/"
+                        target="_blank" rel="noopener noreferrer">YouTube</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Sweet Crumbs. All Rights Reserved.</p>
+
+            <p>Made with ❤️ and lots of sweetness.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+    <!-- GALLERY FILTER JAVASCRIPT -->
+    <script>
+        const filterButtons = document.querySelectorAll(".gallery-filter");
+        const galleryCards = document.querySelectorAll(".gallery-card");
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const selectedFilter = button.dataset.filter;
+
+                filterButtons.forEach(btn => {
+                    btn.classList.remove("active");
+                    btn.setAttribute("aria-pressed", "false");
+                });
+
+                button.classList.add("active");
+                button.setAttribute("aria-pressed", "true");
+
+                galleryCards.forEach(card => {
+
+                    const category = card.dataset.category;
+
+                    if (selectedFilter === "all" || category === selectedFilter) {
+                        card.hidden = false;
+                    } else {
+                        card.hidden = true;
+                    }
+
+                });
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>
+
+
+
+

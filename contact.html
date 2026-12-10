@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Sweet Crumbs</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                SWEET CRUMBS<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-link" id="nav-link">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="menu.html">OUR MENU</a></li>
+                <li><a href="index.html#cakes">OUR CAKES</a></li>
+                <li><a href="gallery.html">GALLERY</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+                <li><a href="#contact-form" class="order-btn">ORDER NOW</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- CONTACT HERO -->
+    <section class="contact-hero">
+
+        <div class="contact-hero-overlay"></div>
+
+        <div class="contact-hero-content">
+
+            <span class="contact-eyebrow">
+                ✦ WE WOULD LOVE TO HEAR FROM YOU ✦
+            </span>
+
+            <h1>
+                Let's Make Something
+                <span>Sweet Together.</span>
+            </h1>
+
+            <p>
+                Have a celebration coming up or craving something delicious?
+                Tell us what you're dreaming of. We are here to make it sweeter.
+            </p>
+
+            <a href="#contact-form" class="contact-main-btn">
+                Get In Touch <span>→</span>
+            </a>
+
+        </div>
+
+        <div class="contact-hero-bottom">
+            EVERY SWEET MOMENT STARTS WITH A HELLO
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT INTRO -->
+    <section class="contact-intro">
+
+        <span class="contact-small-title">A LITTLE HELLO GOES A LONG WAY</span>
+
+        <h2>
+            Every Great Celebration
+            <span>Deserves a Sweet Beginning.</span>
+        </h2>
+
+        <p>
+            Whether you need a birthday cake, a special dessert
+            or simply want to ask us something, we would be happy
+            to help you.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-details">
+
+        <div class="contact-info-card">
+
+            <div class="contact-icon">☎</div>
+
+            <span>GIVE US A CALL</span>
+
+            <h3>Let's Talk!</h3>
+
+            <p>Have a quick question? We would love to help.</p>
+
+            <a href="tel:+918264367503">+91 82643 67503</a>
+
+        </div>
+
+
+        <div class="contact-info-card contact-info-featured">
+
+            <div class="contact-icon">✉</div>
+
+            <span>DROP US A MESSAGE</span>
+
+            <h3>Write to Us</h3>
+
+            <p>For questions, custom cakes and special requests.</p>
+
+            <a href="mailto:hello@sweetcrumbs.com">
+                hello@sweetcrumbs.com
+            </a>
+
+            <small>Replace with your actual bakery email.</small>
+
+        </div>
+
+
+        <div class="contact-info-card">
+
+            <div class="contact-icon">◷</div>
+
+            <span>WHEN WE ARE HERE</span>
+
+            <h3>Opening Hours</h3>
+
+            <p>Monday – Sunday</p>
+
+            <strong>9:00 AM – 9:00 PM</strong>
+
+            <small>Update these timings as needed.</small>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORM SECTION -->
+    <section class="contact-form-section" id="contact-form">
+
+        <div class="contact-form-image">
+
+            <div class="form-image-overlay">
+
+                <span>BAKED WITH LOVE</span>
+
+                <h2>
+                    Your Sweet
+                    <em>Story Starts Here.</em>
+                </h2>
+
+                <p>
+                    Tell us about your special occasion.
+                    We will help you make it memorable.
+                </p>
+
+                <div class="form-image-decoration">
+                    ✦ &nbsp; MADE FRESH, MADE FOR YOU &nbsp; ✦
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="contact-form-content">
+
+            <span class="contact-small-title">PLACE YOUR ORDER</span>
+
+            <h2>Let's Get in <span>Touch.</span></h2>
+
+            <p class="form-description">
+                Fill in your details and tell us about your dream cake.
+                Your order details will open directly in WhatsApp.
+            </p>
+
+
+            <form id="sweet-contact-form">
+
+                <!-- CUSTOMER DETAILS -->
+                <h3 class="form-subheading">Your Details</h3>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="customer-name">Your Name *</label>
+
+                        <input type="text" id="customer-name"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-phone">Phone Number *</label>
+
+                        <input type="tel" id="customer-phone"
+                            placeholder="Enter your phone number"
+                            pattern="[0-9+\s()-]{7,20}" required>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+
+                    <input type="email" id="customer-email"
+                        placeholder="Enter your email">
+                </div>
+
+
+                <!-- ORDER DETAILS -->
+                <h3 class="form-subheading">Your Cake Details</h3>
+
+                <div class="form-group">
+                    <label for="customer-subject">What would you like to order? *</label>
+
+                    <select id="customer-subject" required>
+                        <option value="">Select an option</option>
+                        <option value="Birthday Cake">Birthday Cake</option>
+                        <option value="Wedding Cake">Wedding Cake</option>
+                        <option value="Anniversary Cake">Anniversary Cake</option>
+                        <option value="Custom Cake">Custom Cake</option>
+                        <option value="Chocolate Cake">Chocolate Cake</option>
+                        <option value="Other Bakery Items">Other Bakery Items</option>
+                        <option value="General Enquiry">General Enquiry</option>
+                    </select>
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="cake-flavour">Cake Flavour *</label>
+
+                        <select id="cake-flavour" required>
+                            <option value="">Choose flavour</option>
+                            <option value="Chocolate">Chocolate</option>
+                            <option value="Vanilla">Vanilla</option>
+                            <option value="Red Velvet">Red Velvet</option>
+                            <option value="Strawberry">Strawberry</option>
+                            <option value="Blueberry">Blueberry</option>
+                            <option value="Butterscotch">Butterscotch</option>
+                            <option value="Black Forest">Black Forest</option>
+                            <option value="White Forest">White Forest</option>
+                            <option value="Other / Need Suggestion">Other / Need Suggestion</option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="cake-size">Cake Weight *</label>
+
+                        <select id="cake-size" required>
+                            <option value="">Choose weight</option>
+                            <option value="0.5 KG">0.5 KG</option>
+                            <option value="1 KG">1 KG</option>
+                            <option value="1.5 KG">1.5 KG</option>
+                            <option value="2 KG">2 KG</option>
+                            <option value="3 KG">3 KG</option>
+                            <option value="4 KG">4 KG</option>
+                            <option value="Need Suggestion">Need Suggestion</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="cake-date">Required Delivery Date *</label>
+
+                    <input type="date" id="cake-date" required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="cake-design">Cake Design / Description *</label>
+
+                    <textarea id="cake-design"
+                        rows="4"
+                        placeholder="Example: I want a pink birthday cake with flowers, a name written on it and a beautiful design..."
+                        required></textarea>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="delivery-address">Delivery Address *</label>
+
+                    <textarea id="delivery-address"
+                        rows="3"
+                        placeholder="Enter your complete delivery address..."
+                        required></textarea>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="customer-message">Additional Message</label>
+
+                    <textarea id="customer-message"
+                        rows="3"
+                        placeholder="Any extra instructions or special requests?"></textarea>
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit" class="contact-submit-btn">
+                    Send Order on WhatsApp
+                    <span>→</span>
+                </button>
+
+                <p class="form-note">
+                    Your order details will open in WhatsApp.
+                    Please press Send to share your order with us.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- SPECIAL ORDER SECTION -->
+    <section class="contact-special">
+
+        <div class="special-content">
+
+            <span>MADE FOR YOUR SPECIAL MOMENTS</span>
+
+            <h2>
+                Dream It.
+                <em>We'll Bake It.</em>
+            </h2>
+
+            <p>
+                Birthdays, anniversaries, weddings or just because —
+                let's make every occasion a little more delicious.
+            </p>
+
+            <a href="menu.html" class="contact-main-btn">
+                Explore Our Menu →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ SECTION -->
+    <section class="contact-faq">
+
+        <div class="contact-section-heading">
+
+            <span class="contact-small-title">A FEW QUICK ANSWERS</span>
+
+            <h2>Frequently Asked <span>Questions.</span></h2>
+
+            <p>Some helpful information before you place your order.</p>
+
+        </div>
+
+
+        <div class="faq-list">
+
+            <details class="faq-item">
+                <summary>Can I order a customised cake?</summary>
+                <p>
+                    Yes! You can contact us with your preferred flavour,
+                    design and occasion details. We will discuss your
+                    requirements with you.
+                </p>
+            </details>
+
+
+            <details class="faq-item">
+                <summary>How early should I place my order?</summary>
+                <p>
+                    Please contact us in advance so we can check
+                    availability and discuss your order requirements.
+                </p>
+            </details>
+
+
+            <details class="faq-item">
+                <summary>Can I ask about cake flavours and prices?</summary>
+                <p>
+                    Absolutely! Send us a message with the cake or
+                    dessert you are interested in, and we can help
+                    you with the details.
+                </p>
+            </details>
+
+
+            <details class="faq-item">
+                <summary>How can I contact Sweet Crumbs?</summary>
+                <p>
+                    You can call us or use the contact form on this page.
+                    The form will open WhatsApp with your enquiry.
+                </p>
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="contact-bottom-cta">
+
+        <span>A LITTLE SWEETNESS CAN CHANGE EVERYTHING</span>
+
+        <h2>We Can't Wait to Hear From You!</h2>
+
+        <p>
+            Let's create something beautiful, delicious
+            and unforgettable together.
+        </p>
+
+        <a href="menu.html" class="contact-main-btn">
+            Discover Sweetness →
+        </a>
+
+    </section>
+
+
+    <!-- COMMON FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <a href="index.html" class="footer-logo">
+                    SWEET CRUMBS<span>.</span>
+                </a>
+
+                <p>
+                    Freshly baked happiness in every bite.
+                    Making your special moments a little sweeter.
+                </p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="index.html#cakes">Our Cakes</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Contact Us</h3>
+
+                <p>Your Bakery Address, India</p>
+                <p>+91 82643 67503</p>
+                <p>hello@sweetcrumbs.com</p>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Follow Us</h3>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/"
+                        target="_blank" rel="noopener noreferrer">Instagram</a>
+
+                    <a href="https://www.facebook.com/"
+                        target="_blank" rel="noopener noreferrer">Facebook</a>
+
+                    <a href="https://www.youtube.com/"
+                        target="_blank" rel="noopener noreferrer">YouTube</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Sweet Crumbs. All Rights Reserved.</p>
+
+            <p>Made with ❤️ and lots of sweetness.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- WHATSAPP ORDER FORM SCRIPT -->
+    <script>
+
+        const contactForm = document.getElementById("sweet-contact-form");
+
+        contactForm.addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            if (!contactForm.reportValidity()) {
+                return;
+            }
+
+            // Customer Details
+            const name = document.getElementById("customer-name").value.trim();
+            const phone = document.getElementById("customer-phone").value.trim();
+            const email = document.getElementById("customer-email").value.trim();
+
+            // Cake Details
+            const subject = document.getElementById("customer-subject").value;
+            const flavour = document.getElementById("cake-flavour").value;
+            const size = document.getElementById("cake-size").value;
+            const date = document.getElementById("cake-date").value;
+            const design = document.getElementById("cake-design").value.trim();
+            const address = document.getElementById("delivery-address").value.trim();
+            const message = document.getElementById("customer-message").value.trim();
+
+
+            // WhatsApp Message
+            const whatsappMessage =
+
+                "Hello Sweet Crumbs! I want to place an order.%0A%0A" +
+
+                "*CUSTOMER DETAILS*%0A" +
+                "Name: " + name + "%0A" +
+                "Phone: " + phone + "%0A" +
+                "Email: " + (email || "Not provided") + "%0A%0A" +
+
+                "*CAKE ORDER DETAILS*%0A" +
+                "Cake Type: " + subject + "%0A" +
+                "Flavour: " + flavour + "%0A" +
+                "Cake Weight: " + size + "%0A" +
+                "Delivery Date: " + date + "%0A" +
+                "Cake Design: " + design + "%0A%0A" +
+
+                "*DELIVERY ADDRESS*%0A" +
+                address + "%0A%0A" +
+
+                "*ADDITIONAL MESSAGE*%0A" +
+                (message || "No additional message");
+
+
+            // Your WhatsApp Number
+            const whatsappURL =
+                "https://wa.me/918264367503?text=" +
+                encodeURIComponent(decodeURIComponent(whatsappMessage));
+
+
+            // Open WhatsApp
+            window.open(whatsappURL, "_blank");
+
+        });
+
+    </script>
+
+
+    <!-- COMMON JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
