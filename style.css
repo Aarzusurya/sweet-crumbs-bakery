@@ -138,7 +138,7 @@ header {
             rgba(100, 35, 58, 0.40),
             rgba(100, 35, 58, 0.40)
         ),
-        url("images/cake-bg.png");
+        url("Images/cake-bg.png");
 
     background-size: cover;
     background-position: center;
@@ -755,7 +755,7 @@ header {
     align-items: center;
     background:
         linear-gradient(90deg, rgba(43, 25, 29, .66), rgba(43, 25, 29, .12)),
-        url("images/about.hero.jpg") center/cover no-repeat;
+        url("Images/about.hero.jpg") center/cover no-repeat;
 }
 
 .about-hero-new-content {
@@ -1275,7 +1275,7 @@ header {
     text-align: center;
     background:
         linear-gradient(rgba(58, 34, 40, .62), rgba(58, 34, 40, .62)),
-        url("images/about-cta.jpg") center/cover no-repeat;
+        url("Images/about-cta.jpg") center/cover no-repeat;
 }
 
 .about-cta-new-content {
@@ -1485,7 +1485,7 @@ header {
             rgba(42, 23, 24, 0.78),
             rgba(42, 23, 24, 0.20)
         ),
-        url("images/menu-hero.jpg");
+        url("Images/menu-hero.jpg");
 
     background-size: cover;
     background-position: center;
@@ -1764,7 +1764,7 @@ header {
             rgba(56, 30, 35, 0.80),
             rgba(56, 30, 35, 0.80)
         ),
-        url("images/menu-cta.jpg");
+        url("Images/menu-cta.jpg");
 
     background-size: cover;
     background-position: center;
@@ -1982,7 +1982,7 @@ header {
 .gallery-hero {
     min-height: 690px;
     background:
-        url("images/gallery-hero.jpg") center/cover no-repeat;
+        url("Images/gallery-hero.jpg") center/cover no-repeat;
     position: relative;
     display: flex;
     align-items: center;
@@ -2742,7 +2742,7 @@ header {
             rgba(67, 34, 45, .82),
             rgba(67, 34, 45, .82)
         ),
-        url("images/gallery-cta.jpg") center/cover no-repeat;
+        url("Images/gallery-cta.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -3090,7 +3090,7 @@ header {
     min-height: 650px;
     position: relative;
     background:
-        url("images/contact-hero.jpg") center/cover no-repeat;
+        url("Images/contact-hero.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -3337,7 +3337,7 @@ header {
     min-height: 650px;
     position: relative;
     background:
-        url("images/about-baker.jpg") center/cover no-repeat;
+        url("Images/about-baker.jpg") center/cover no-repeat;
     overflow: hidden;
     border-radius: 12px;
 }
@@ -3531,7 +3531,7 @@ header {
             rgba(66, 34, 45, .82),
             rgba(66, 34, 45, .82)
         ),
-        url("images/contact-special.jpg") center/cover no-repeat;
+        url("Images/contact-special.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
