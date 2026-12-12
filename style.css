@@ -503,6 +503,11 @@ header {
     opacity: 0.9;
 }
 
+.contact-detail a {
+    color: inherit;
+    text-underline-offset: 3px;
+}
+
 .contact-form {
     background: white;
     padding: 40px 30px;
@@ -638,15 +643,15 @@ header {
 
 
 /* =========================================
-   WHATSAPP BUTTON
+   FLOATING CONTACT BUTTON
 ========================================= */
 
-.whatsapp-btn {
+.contact-float-btn {
     position: fixed;
     right: 25px;
     bottom: 25px;
     z-index: 999;
-    background: #25D366;
+    background: #b65c78;
     color: white;
     text-decoration: none;
     padding: 14px 22px;
@@ -657,8 +662,8 @@ header {
     transition: 0.3s;
 }
 
-.whatsapp-btn:hover {
-    background: #1da851;
+.contact-float-btn:hover {
+    background: #873e59;
     transform: translateY(-5px);
 }
 
@@ -4166,7 +4171,7 @@ header {
         line-height: 1.6;
     }
 
-    .whatsapp-btn {
+    .contact-float-btn {
         right: 14px;
         bottom: 14px;
         padding: 12px 17px;
@@ -4269,7 +4274,7 @@ header {
         font-size: 11px;
     }
 
-    .whatsapp-btn {
+    .contact-float-btn {
         right: 10px;
         bottom: 10px;
         padding: 11px 14px;
