@@ -387,6 +387,13 @@ header {
     transform: translateY(-3px);
 }
 
+.cakes-more,
+.gallery-more,
+.contact-more {
+    margin-top: 35px;
+    text-align: center;
+}
+
 
 /* =========================================
    GALLERY SECTION
@@ -504,8 +511,35 @@ header {
 }
 
 .contact-detail a {
-    color: inherit;
-    text-underline-offset: 3px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    margin-top: 4px;
+    padding: 8px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 24px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.contact-detail a:hover {
+    background: white;
+    border-color: white;
+    color: #b65c78;
+}
+
+.contact-detail a:focus-visible {
+    outline: 3px solid #ffe1e9;
+    outline-offset: 3px;
+}
+
+.contact-more {
+    max-width: 1100px;
+    margin-right: auto;
+    margin-left: auto;
 }
 
 .contact-form {
