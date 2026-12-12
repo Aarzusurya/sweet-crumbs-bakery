@@ -41,54 +41,86 @@ if (menuToggle && navLink) {
 
 
 // ============================
-// CONTACT FORM - WHATSAPP
+// WEB3FORMS SUBMISSIONS
 // ============================
 
-const contactForm = document.getElementById("contact-form");
-const formMessage = document.getElementById("form-message");
+const WEB3FORMS_ACCESS_KEY = "4e3b4e43-c0a9-4169-9c43-4851b349f9b3";
 
-if (contactForm) {
+function setupWeb3FormsSubmission(form, status, successMessage) {
 
-    contactForm.addEventListener("submit", function (event) {
+    if (!form || !status) {
+        return;
+    }
+
+    form.addEventListener("submit", async function (event) {
 
         event.preventDefault();
 
-        const name = document.getElementById("customer-name").value.trim();
-        const email = document.getElementById("customer-email").value.trim();
-        const phone = document.getElementById("customer-phone").value.trim();
-        const message = document.getElementById("customer-message").value.trim();
-
-        if (!name || !email || !phone || !message) {
-
-            formMessage.textContent = "Please fill in all the fields.";
-
+        if (!form.reportValidity()) {
             return;
-
         }
 
-        const whatsappNumber = "918264367503";
+        const submitButton = form.querySelector('button[type="submit"]');
+        const formData = new FormData(form);
 
-        const whatsappMessage =
-            `Hello Sweet Crumbs!
+        formData.set("access_key", WEB3FORMS_ACCESS_KEY);
+        formData.set(
+            "subject",
+            form.id === "sweet-contact-form"
+                ? "New cake order request - Sweet Crumbs"
+                : "New contact message - Sweet Crumbs"
+        );
+        status.textContent = "Sending...";
 
-Name: ${name}
-Email: ${email}
-Phone: ${phone}
+        if (submitButton) {
+            submitButton.disabled = true;
+        }
 
-Message: ${message}`;
+        try {
 
-        const whatsappURL =
-            `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+            const response = await fetch("https://api.web3forms.com/submit", {
+                method: "POST",
+                body: formData
+            });
+            const result = await response.json();
 
-        formMessage.textContent = "Opening WhatsApp...";
+            if (!response.ok || !result.success) {
+                throw new Error(result.message || "Web3Forms submission failed.");
+            }
 
-        window.open(whatsappURL, "_blank");
+            form.reset();
+            status.textContent = successMessage;
 
-        contactForm.reset();
+        } catch (error) {
+
+            console.error("Web3Forms submission failed:", error);
+            status.textContent = "Sorry, your request could not be sent. Please try again.";
+
+        } finally {
+
+            if (submitButton) {
+                submitButton.disabled = false;
+            }
+
+        }
 
     });
 
 }
+
+setupWeb3FormsSubmission(
+    document.getElementById("contact-form"),
+    document.getElementById("form-message"),
+    "Thank you! Your message has been sent."
+);
+
+const orderForm = document.getElementById("sweet-contact-form");
+
+setupWeb3FormsSubmission(
+    orderForm,
+    orderForm ? orderForm.querySelector(".form-note") : null,
+    "Thank you! Your order request has been sent."
+);
 
 
 

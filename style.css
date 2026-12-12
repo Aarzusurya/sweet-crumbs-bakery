@@ -1,4 +1,3 @@
-
 /* =========================================
    GOOGLE FONT
 ========================================= */
@@ -134,10 +133,8 @@ header {
     min-height: 100vh;
     width: 100%;
     background:
-        linear-gradient(
-            rgba(100, 35, 58, 0.40),
-            rgba(100, 35, 58, 0.40)
-        ),
+        linear-gradient(rgba(100, 35, 58, 0.40),
+            rgba(100, 35, 58, 0.40)),
         url("Images/cake-bg.png");
 
     background-size: cover;
@@ -487,7 +484,7 @@ header {
     margin-bottom: 15px;
 }
 
-.contact-info > p {
+.contact-info>p {
     font-size: 14px;
     margin-bottom: 30px;
 }
@@ -1249,7 +1246,7 @@ header {
     font-size: 15px;
 }
 
-.about-review-card > span {
+.about-review-card>span {
     display: inline-block;
     margin-top: 6px;
     color: #a67c82;
@@ -1480,11 +1477,9 @@ header {
     padding: 150px 10% 100px;
 
     background:
-        linear-gradient(
-            90deg,
+        linear-gradient(90deg,
             rgba(42, 23, 24, 0.78),
-            rgba(42, 23, 24, 0.20)
-        ),
+            rgba(42, 23, 24, 0.20)),
         url("Images/menu-hero.jpg");
 
     background-size: cover;
@@ -1498,7 +1493,7 @@ header {
     max-width: 600px;
 }
 
-.menu-hero-content > span {
+.menu-hero-content>span {
     font-size: 12px;
     letter-spacing: 4px;
     font-weight: 600;
@@ -1626,7 +1621,7 @@ header {
     margin-bottom: 45px;
 }
 
-.menu-heading > span {
+.menu-heading>span {
     font-size: 11px;
     letter-spacing: 3px;
     font-weight: 600;
@@ -1760,10 +1755,8 @@ header {
     text-align: center;
     padding: 90px 20px;
     background:
-        linear-gradient(
-            rgba(56, 30, 35, 0.80),
-            rgba(56, 30, 35, 0.80)
-        ),
+        linear-gradient(rgba(56, 30, 35, 0.80),
+            rgba(56, 30, 35, 0.80)),
         url("Images/menu-cta.jpg");
 
     background-size: cover;
@@ -1771,7 +1764,7 @@ header {
     color: #fff;
 }
 
-.menu-cta > span {
+.menu-cta>span {
     font-size: 11px;
     letter-spacing: 3px;
     color: #efc1cb;
@@ -1796,7 +1789,7 @@ header {
     line-height: 1.8;
 }
 
-.menu-cta > a {
+.menu-cta>a {
     display: inline-block;
     text-decoration: none;
     background: #e7b9c4;
@@ -1807,7 +1800,7 @@ header {
     transition: 0.3s ease;
 }
 
-.menu-cta > a:hover {
+.menu-cta>a:hover {
     background: #fff;
     transform: translateY(-3px);
 }
@@ -1882,7 +1875,7 @@ header {
         padding: 130px 6% 70px;
     }
 
-    .menu-hero-content > span {
+    .menu-hero-content>span {
         font-size: 9px;
         letter-spacing: 2px;
     }
@@ -1925,7 +1918,7 @@ header {
     .menu-card-image img,
     .menu-card-bottom a,
     .menu-hero-btn,
-    .menu-cta > a {
+    .menu-cta>a {
         transition: none;
     }
 
@@ -1995,12 +1988,10 @@ header {
 .gallery-hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        90deg,
-        rgba(47, 24, 33, .70),
-        rgba(47, 24, 33, .35),
-        rgba(47, 24, 33, .60)
-    );
+    background: linear-gradient(90deg,
+            rgba(47, 24, 33, .70),
+            rgba(47, 24, 33, .35),
+            rgba(47, 24, 33, .60));
 }
 
 .gallery-hero-content {
@@ -2580,7 +2571,7 @@ header {
     color: #ae7888;
 }
 
-.baking-content > p {
+.baking-content>p {
     color: var(--gallery-text);
     font-size: 14px;
     line-height: 2;
@@ -2679,7 +2670,7 @@ header {
     margin-bottom: 23px;
 }
 
-.review-card > p {
+.review-card>p {
     color: #76656b;
     font-family: "Playfair Display", serif;
     font-size: 16px;
@@ -2738,10 +2729,8 @@ header {
     min-height: 470px;
     padding: 100px 20px;
     background:
-        linear-gradient(
-            rgba(67, 34, 45, .82),
-            rgba(67, 34, 45, .82)
-        ),
+        linear-gradient(rgba(67, 34, 45, .82),
+            rgba(67, 34, 45, .82)),
         url("Images/gallery-cta.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
@@ -2753,7 +2742,7 @@ header {
     max-width: 750px;
 }
 
-.cta-content > span {
+.cta-content>span {
     color: #e9bdc9;
     font-size: 11px;
     font-weight: 700;
@@ -2981,7 +2970,7 @@ header {
         padding: 28px 23px;
     }
 
-    .review-card > p {
+    .review-card>p {
         min-height: auto;
     }
 
@@ -3102,12 +3091,10 @@ header {
 .contact-hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        90deg,
-        rgba(49, 26, 35, .76),
-        rgba(49, 26, 35, .42),
-        rgba(49, 26, 35, .72)
-    );
+    background: linear-gradient(90deg,
+            rgba(49, 26, 35, .76),
+            rgba(49, 26, 35, .42),
+            rgba(49, 26, 35, .72));
 }
 
 .contact-hero-content {
@@ -3219,7 +3206,7 @@ header {
     font-style: italic;
 }
 
-.contact-intro > p {
+.contact-intro>p {
     max-width: 650px;
     margin: auto;
     color: var(--contact-text);
@@ -3274,7 +3261,7 @@ header {
     font-size: 25px;
 }
 
-.contact-info-card > span {
+.contact-info-card>span {
     display: block;
     color: #b17b8b;
     font-size: 9px;
@@ -3298,8 +3285,8 @@ header {
     margin-bottom: 15px;
 }
 
-.contact-info-card > a,
-.contact-info-card > strong {
+.contact-info-card>a,
+.contact-info-card>strong {
     color: var(--contact-wine);
     font-size: 13px;
     font-weight: 700;
@@ -3307,7 +3294,7 @@ header {
     overflow-wrap: anywhere;
 }
 
-.contact-info-card > a:hover {
+.contact-info-card>a:hover {
     color: #b17b8b;
 }
 
@@ -3349,14 +3336,12 @@ header {
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    background: linear-gradient(
-        to top,
-        rgba(54, 28, 39, .88),
-        rgba(54, 28, 39, .05)
-    );
+    background: linear-gradient(to top,
+            rgba(54, 28, 39, .88),
+            rgba(54, 28, 39, .05));
 }
 
-.form-image-overlay > span {
+.form-image-overlay>span {
     color: #f2cbd5;
     font-size: 10px;
     font-weight: 700;
@@ -3527,10 +3512,8 @@ header {
     min-height: 440px;
     padding: 90px 20px;
     background:
-        linear-gradient(
-            rgba(66, 34, 45, .82),
-            rgba(66, 34, 45, .82)
-        ),
+        linear-gradient(rgba(66, 34, 45, .82),
+            rgba(66, 34, 45, .82)),
         url("Images/contact-special.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
@@ -3542,8 +3525,8 @@ header {
     max-width: 720px;
 }
 
-.special-content > span,
-.contact-bottom-cta > span {
+.special-content>span,
+.contact-bottom-cta>span {
     display: block;
     color: #e9bdc9;
     font-size: 10px;
@@ -3641,7 +3624,7 @@ header {
     content: "−";
 }
 
-.faq-item > p {
+.faq-item>p {
     color: var(--contact-text);
     font-size: 12px;
     line-height: 1.9;
@@ -3660,7 +3643,7 @@ header {
     padding: 85px 20px;
 }
 
-.contact-bottom-cta > span {
+.contact-bottom-cta>span {
     color: #a56d7e;
 }
 
@@ -3876,6 +3859,333 @@ header {
     .contact-main-btn,
     .contact-submit-btn {
         transition: none;
+    }
+
+}
+
+
+/* =========================================
+   SHARED SITE RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 900px) {
+
+    header {
+        top: 14px;
+    }
+
+    .navbar {
+        position: relative;
+        width: 92%;
+        padding: 12px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex: 0 0 auto;
+        padding: 2px 4px;
+        line-height: 1;
+    }
+
+    .nav-link {
+        display: none;
+        position: absolute;
+        top: calc(100% + 10px);
+        right: 0;
+        left: 0;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px;
+        background: rgba(75, 35, 51, 0.97);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+        box-shadow: 0 12px 30px rgba(40, 20, 28, 0.2);
+    }
+
+    .nav-link.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .nav-link li a {
+        display: block;
+        padding: 12px 14px;
+        font-size: 13px;
+    }
+
+    .nav-link li .order-btn {
+        margin-top: 5px;
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .about {
+        min-height: 0;
+        flex-direction: column;
+        gap: 35px;
+        padding: 75px 7%;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .about-image img {
+        max-width: none;
+        height: clamp(260px, 58vw, 420px);
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    html {
+        scroll-padding-top: 20px;
+    }
+
+    .home {
+        min-height: 680px;
+        padding: 125px 7% 75px;
+        background-position: 58% center;
+    }
+
+    .home-content {
+        max-width: 520px;
+    }
+
+    .home-content h1 {
+        font-size: clamp(38px, 9vw, 48px);
+    }
+
+    .home-buttons {
+        gap: 12px;
+    }
+
+    .home-buttons a {
+        padding: 12px 19px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(27px, 7vw, 36px);
+        line-height: 1.25;
+    }
+
+    .cakes,
+    .gallery,
+    .contact {
+        padding: 70px 6%;
+    }
+
+    .cake-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .cake-card img {
+        height: clamp(145px, 38vw, 220px);
+    }
+
+    .cake-info {
+        padding: 16px 12px;
+    }
+
+    .cake-info h3 {
+        font-size: 16px;
+    }
+
+    .cake-info p {
+        min-height: 0;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .gallery-item {
+        height: clamp(220px, 65vw, 320px);
+    }
+
+    .gallery-overlay {
+        opacity: 1;
+        background: linear-gradient(transparent, rgba(65, 25, 40, 0.58));
+        align-items: flex-end;
+    }
+
+    .gallery-overlay h3 {
+        width: 100%;
+        padding: 18px;
+        transform: none;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 30px 22px;
+    }
+
+    .footer {
+        padding: 55px 7% 20px;
+    }
+
+    .footer-container {
+        gap: 28px 20px;
+    }
+
+    .footer-bottom {
+        padding-top: 18px;
+    }
+
+    .footer-bottom p {
+        line-height: 1.6;
+    }
+
+    .whatsapp-btn {
+        right: 14px;
+        bottom: 14px;
+        padding: 12px 17px;
+        font-size: 12px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .navbar {
+        width: 94%;
+        padding: 11px 16px;
+    }
+
+    .logo {
+        font-size: 18px;
+        letter-spacing: 0.5px;
+    }
+
+    .menu-toggle {
+        font-size: 25px;
+    }
+
+    .home {
+        min-height: 620px;
+        padding: 115px 6% 65px;
+    }
+
+    .tagline {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .home-content h1 {
+        font-size: clamp(35px, 10vw, 43px);
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about {
+        padding: 60px 6%;
+    }
+
+    .about-content h2 {
+        font-size: clamp(29px, 8vw, 36px);
+    }
+
+    .cake-container {
+        grid-template-columns: 1fr;
+        max-width: 390px;
+        margin: 0 auto;
+    }
+
+    .cake-card img {
+        height: 245px;
+    }
+
+    .cake-info {
+        padding: 20px;
+    }
+
+    .gallery-item {
+        height: 250px;
+    }
+
+    .contact-container {
+        gap: 18px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 25px 18px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .footer-box h3 {
+        margin-bottom: 12px;
+    }
+
+    .social-links {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+
+    .whatsapp-btn {
+        right: 10px;
+        bottom: 10px;
+        padding: 11px 14px;
+        font-size: 11px;
+    }
+
+}
+
+
+@media (max-width: 360px) {
+
+    .navbar {
+        width: 96%;
+        padding: 10px 13px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .home-buttons a {
+        width: 100%;
+        text-align: center;
     }
 
 }

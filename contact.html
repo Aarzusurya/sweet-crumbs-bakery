@@ -127,8 +127,8 @@
 
             <p>For questions, custom cakes and special requests.</p>
 
-            <a href="mailto:hello@sweetcrumbs.com">
-                hello@sweetcrumbs.com
+            <a href="mailto:kkrish5080@gmail.com">
+                kkrish5080@gmail.com
             </a>
 
             <small>Replace with your actual bakery email.</small>
@@ -191,7 +191,7 @@
 
             <p class="form-description">
                 Fill in your details and tell us about your dream cake.
-                Your order details will open directly in WhatsApp.
+                Your order details will be sent to our bakery.
             </p>
 
 
@@ -206,6 +206,7 @@
                         <label for="customer-name">Your Name *</label>
 
                         <input type="text" id="customer-name"
+                            name="name"
                             placeholder="Enter your name" required>
                     </div>
 
@@ -213,8 +214,9 @@
                         <label for="customer-phone">Phone Number *</label>
 
                         <input type="tel" id="customer-phone"
+                            name="phone"
                             placeholder="Enter your phone number"
-                            pattern="[0-9+\s()-]{7,20}" required>
+                            pattern="[0-9+\s\(\)\-]{7,20}" required>
                     </div>
 
                 </div>
@@ -224,6 +226,7 @@
                     <label for="customer-email">Email Address</label>
 
                     <input type="email" id="customer-email"
+                        name="email"
                         placeholder="Enter your email">
                 </div>
 
@@ -234,7 +237,7 @@
                 <div class="form-group">
                     <label for="customer-subject">What would you like to order? *</label>
 
-                    <select id="customer-subject" required>
+                    <select id="customer-subject" name="order_type" required>
                         <option value="">Select an option</option>
                         <option value="Birthday Cake">Birthday Cake</option>
                         <option value="Wedding Cake">Wedding Cake</option>
@@ -252,7 +255,7 @@
                     <div class="form-group">
                         <label for="cake-flavour">Cake Flavour *</label>
 
-                        <select id="cake-flavour" required>
+                        <select id="cake-flavour" name="flavour" required>
                             <option value="">Choose flavour</option>
                             <option value="Chocolate">Chocolate</option>
                             <option value="Vanilla">Vanilla</option>
@@ -270,7 +273,7 @@
                     <div class="form-group">
                         <label for="cake-size">Cake Weight *</label>
 
-                        <select id="cake-size" required>
+                        <select id="cake-size" name="cake_weight" required>
                             <option value="">Choose weight</option>
                             <option value="0.5 KG">0.5 KG</option>
                             <option value="1 KG">1 KG</option>
@@ -288,7 +291,8 @@
                 <div class="form-group">
                     <label for="cake-date">Required Delivery Date *</label>
 
-                    <input type="date" id="cake-date" required>
+                    <input type="date" id="cake-date"
+                        name="delivery_date" required>
                 </div>
 
 
@@ -296,6 +300,7 @@
                     <label for="cake-design">Cake Design / Description *</label>
 
                     <textarea id="cake-design"
+                        name="cake_design"
                         rows="4"
                         placeholder="Example: I want a pink birthday cake with flowers, a name written on it and a beautiful design..."
                         required></textarea>
@@ -306,6 +311,7 @@
                     <label for="delivery-address">Delivery Address *</label>
 
                     <textarea id="delivery-address"
+                        name="delivery_address"
                         rows="3"
                         placeholder="Enter your complete delivery address..."
                         required></textarea>
@@ -316,6 +322,7 @@
                     <label for="customer-message">Additional Message</label>
 
                     <textarea id="customer-message"
+                        name="additional_message"
                         rows="3"
                         placeholder="Any extra instructions or special requests?"></textarea>
                 </div>
@@ -323,13 +330,12 @@
 
                 <!-- SUBMIT BUTTON -->
                 <button type="submit" class="contact-submit-btn">
-                    Send Order on WhatsApp
+                    Send Order Request
                     <span>→</span>
                 </button>
 
-                <p class="form-note">
-                    Your order details will open in WhatsApp.
-                    Please press Send to share your order with us.
+                <p class="form-note" aria-live="polite">
+                    Your order details will be sent to our bakery.
                 </p>
 
             </form>
@@ -414,7 +420,7 @@
                 <summary>How can I contact Sweet Crumbs?</summary>
                 <p>
                     You can call us or use the contact form on this page.
-                    The form will open WhatsApp with your enquiry.
+                    Your enquiry will be sent to our bakery.
                 </p>
             </details>
 
@@ -483,7 +489,7 @@
 
                 <p>Your Bakery Address, India</p>
                 <p>+91 82643 67503</p>
-                <p>hello@sweetcrumbs.com</p>
+                <p>kkrish5080@gmail.com</p>
 
             </div>
 
@@ -519,72 +525,6 @@
         </div>
 
     </footer>
-
-
-    <!-- WHATSAPP ORDER FORM SCRIPT -->
-    <script>
-
-        const contactForm = document.getElementById("sweet-contact-form");
-
-        contactForm.addEventListener("submit", function (event) {
-
-            event.preventDefault();
-
-            if (!contactForm.reportValidity()) {
-                return;
-            }
-
-            // Customer Details
-            const name = document.getElementById("customer-name").value.trim();
-            const phone = document.getElementById("customer-phone").value.trim();
-            const email = document.getElementById("customer-email").value.trim();
-
-            // Cake Details
-            const subject = document.getElementById("customer-subject").value;
-            const flavour = document.getElementById("cake-flavour").value;
-            const size = document.getElementById("cake-size").value;
-            const date = document.getElementById("cake-date").value;
-            const design = document.getElementById("cake-design").value.trim();
-            const address = document.getElementById("delivery-address").value.trim();
-            const message = document.getElementById("customer-message").value.trim();
-
-
-            // WhatsApp Message
-            const whatsappMessage =
-
-                "Hello Sweet Crumbs! I want to place an order.%0A%0A" +
-
-                "*CUSTOMER DETAILS*%0A" +
-                "Name: " + name + "%0A" +
-                "Phone: " + phone + "%0A" +
-                "Email: " + (email || "Not provided") + "%0A%0A" +
-
-                "*CAKE ORDER DETAILS*%0A" +
-                "Cake Type: " + subject + "%0A" +
-                "Flavour: " + flavour + "%0A" +
-                "Cake Weight: " + size + "%0A" +
-                "Delivery Date: " + date + "%0A" +
-                "Cake Design: " + design + "%0A%0A" +
-
-                "*DELIVERY ADDRESS*%0A" +
-                address + "%0A%0A" +
-
-                "*ADDITIONAL MESSAGE*%0A" +
-                (message || "No additional message");
-
-
-            // Your WhatsApp Number
-            const whatsappURL =
-                "https://wa.me/918264367503?text=" +
-                encodeURIComponent(decodeURIComponent(whatsappMessage));
-
-
-            // Open WhatsApp
-            window.open(whatsappURL, "_blank");
-
-        });
-
-    </script>
 
 
     <!-- COMMON JAVASCRIPT -->
