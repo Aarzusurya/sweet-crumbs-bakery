@@ -3503,6 +3503,113 @@ header {
     margin-top: 15px;
 }
 
+.form-submit-state {
+    width: 100%;
+    min-height: 340px;
+    padding: 45px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--contact-wine);
+    background:
+        radial-gradient(circle at 50% 0, rgba(255, 255, 255, .95), transparent 58%),
+        linear-gradient(145deg, #fffaf8, #f8e9ec);
+    border: 1px solid #efdee2;
+    border-radius: 12px;
+    animation: formStateEnter .55s ease both;
+}
+
+.form-submit-state__icon {
+    width: 82px;
+    height: 82px;
+    margin-bottom: 24px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: white;
+    background: #b17b8b;
+    box-shadow: 0 12px 28px rgba(113, 59, 77, .2);
+}
+
+.form-submit-state--loading .form-submit-state__icon {
+    border: 4px solid #ead3d9;
+    border-top-color: var(--contact-wine);
+    background: transparent;
+    box-shadow: none;
+    animation: formStateSpin .8s linear infinite;
+}
+
+.form-submit-state--success .form-submit-state__icon {
+    font-size: 42px;
+    animation: formStatePop .55s cubic-bezier(.2, .8, .2, 1.2) both;
+}
+
+.form-submit-state__eyebrow {
+    margin-bottom: 10px;
+    color: #ad7787;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.form-submit-state h3 {
+    margin: 0 0 12px;
+    color: var(--contact-wine);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(26px, 3vw, 34px);
+    font-weight: 500;
+}
+
+.form-submit-state p {
+    max-width: 380px;
+    margin: 0;
+    color: var(--contact-text);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@keyframes formStateEnter {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes formStateSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes formStatePop {
+    from {
+        opacity: 0;
+        transform: scale(.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .form-submit-state,
+    .form-submit-state--loading .form-submit-state__icon,
+    .form-submit-state--success .form-submit-state__icon {
+        animation: none;
+    }
+
+}
+
 
 /* =========================================
    SPECIAL ORDER SECTION

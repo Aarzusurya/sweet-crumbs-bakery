@@ -46,6 +46,39 @@ if (menuToggle && navLink) {
 
 const WEB3FORMS_ACCESS_KEY = "4e3b4e43-c0a9-4169-9c43-4851b349f9b3";
 
+function createSubmissionPanel(isLoading, message) {
+
+    const panel = document.createElement("div");
+    const icon = document.createElement("span");
+    const eyebrow = document.createElement("span");
+    const heading = document.createElement("h3");
+    const description = document.createElement("p");
+
+    panel.className = isLoading
+        ? "form-submit-state form-submit-state--loading"
+        : "form-submit-state form-submit-state--success";
+    panel.setAttribute("role", "status");
+    panel.setAttribute("aria-live", "polite");
+    panel.setAttribute("tabindex", "-1");
+
+    icon.className = "form-submit-state__icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = isLoading ? "" : "✓";
+
+    eyebrow.className = "form-submit-state__eyebrow";
+    eyebrow.textContent = isLoading ? "JUST A MOMENT" : "SWEET SUCCESS";
+
+    heading.textContent = isLoading ? "Sending your details..." : "Thank you!";
+    description.textContent = isLoading
+        ? "Your request is on its way to our bakery."
+        : message;
+
+    panel.append(icon, eyebrow, heading, description);
+
+    return panel;
+
+}
+
 function setupWeb3FormsSubmission(form, status, successMessage) {
 
     if (!form || !status) {
@@ -70,11 +103,15 @@ function setupWeb3FormsSubmission(form, status, successMessage) {
                 ? "New cake order request - Sweet Crumbs"
                 : "New contact message - Sweet Crumbs"
         );
-        status.textContent = "Sending...";
 
         if (submitButton) {
             submitButton.disabled = true;
         }
+
+        const sendingPanel = createSubmissionPanel(true, "");
+        status.textContent = "";
+        form.replaceWith(sendingPanel);
+        sendingPanel.focus();
 
         try {
 
@@ -89,11 +126,14 @@ function setupWeb3FormsSubmission(form, status, successMessage) {
             }
 
             form.reset();
-            status.textContent = successMessage;
+            const successPanel = createSubmissionPanel(false, successMessage);
+            sendingPanel.replaceWith(successPanel);
+            successPanel.focus();
 
         } catch (error) {
 
             console.error("Web3Forms submission failed:", error);
+            sendingPanel.replaceWith(form);
             status.textContent = "Sorry, your request could not be sent. Please try again.";
 
         } finally {
@@ -111,7 +151,7 @@ function setupWeb3FormsSubmission(form, status, successMessage) {
 setupWeb3FormsSubmission(
     document.getElementById("contact-form"),
     document.getElementById("form-message"),
-    "Thank you! Your message has been sent."
+    "Your message has been sent. We'll be in touch soon."
 );
 
 const orderForm = document.getElementById("sweet-contact-form");
@@ -119,7 +159,7 @@ const orderForm = document.getElementById("sweet-contact-form");
 setupWeb3FormsSubmission(
     orderForm,
     orderForm ? orderForm.querySelector(".form-note") : null,
-    "Thank you! Your order request has been sent."
+    "Your order request has been sent. We'll be in touch soon."
 );
 
 
